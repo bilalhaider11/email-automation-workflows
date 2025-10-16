@@ -1,0 +1,25 @@
+# Credential files - DO NOT COMMIT
+client_secret_*.json
+*.apps.googleusercontent.com.json
+
+# n8n credentials
+credentials.json
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
